@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,65:002b00,100:00ff41&height=175&section=header&text=ARTHUR%20OLIVEIRA&fontSize=42&fontColor=00FF41&fontAlignY=38&desc=CI%C3%8ANCIA%20DE%20DADOS%20%7C%20MACHINE%20LEARNING%20%7C%20ENGENHARIA%20DE%20SOFTWARE&descSize=13&descAlignY=62&descColor=A7F3D0&animation=twinkling" alt="Arthur Oliveira" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:05120A,50:0D2E1B,100:05120A&height=165&section=header&text=ARTHUR%20OLIVEIRA&fontSize=40&fontColor=00FF41&fontAlignY=40&desc=CI%C3%8ANCIA%20DE%20DADOS%20%E2%80%A2%20MACHINE%20LEARNING%20%E2%80%A2%20ENGENHARIA%20DE%20SOFTWARE&descSize=13&descColor=86EFAC&descAlignY=65&stroke=00FF41&strokeWidth=1&animation=fadeIn" alt="Arthur Oliveira" />
 </div>
 
 <div align="right">
@@ -71,7 +71,3 @@ Graduando em **Ciência da Computação na UNICAP** (Recife, PE), com foco em **
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-in%2Farthur--leite30-0A0F0D?style=flat-square&labelColor=003B00&color=00FF41&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-leite30)
 [![Email](https://img.shields.io/badge/EMAIL-CONTATO-0A0F0D?style=flat-square&labelColor=003B00&color=00FF41&logo=gmail&logoColor=white)](mailto:seu-email@gmail.com)
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,65:002b00,100:00ff41&height=90&section=footer" alt="Footer" />
-</div>
