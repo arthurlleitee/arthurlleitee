@@ -13,18 +13,18 @@
 <table width="100%">
   <tr>
     <td>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1000&color=00FF41&center=false&vCenter=true&width=760&height=36&lines=arthur%40recife%3A~%24+whoami+--role+%22Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+UNICAP%22;arthur%40recife%3A~%24+focus+--areas+%22Data+Science%2C+Analytics+%26+Databases%22;arthur%40recife%3A~%24+python3+modelagem.py+--dataset+recife_imoveis;arthur%40recife%3A~%24+wake+up%2C+Neo..." alt="Terminal" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1000&color=00FF41&center=false&vCenter=true&width=760&height=36&lines=%3E%20Wake%20up%2C%20Arthur...;%3E%20Ci%C3%AAncia%20de%20Dados%2C%20An%C3%A1lise%20de%20Dados%20%26%20Bancos%20de%20Dados;%3E%20Construindo%20modelos%20preditivos%20e%20aplica%C3%A7%C3%B5es%20em%20produ%C3%A7%C3%A3o;%3E%20Recife%2C%20PE%20%E2%80%A2%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%40%20UNICAP" alt="Apresentação" />
     </td>
   </tr>
 </table>
 
-### `$ whoami`
+### `// Sobre mim`
 
 Graduando em **Ciência da Computação na UNICAP** (Recife, PE), com foco em **Ciência de Dados, Análise de Dados e Bancos de Dados**. Trabalho na construção de pipelines completos — da ingestão e limpeza de dados brutos até modelos preditivos e sistemas em produção.
 
 ---
 
-### `$ ls -la ./projetos`
+### `// Projetos em Destaque`
 
 <table width="100%">
   <tr>
@@ -49,7 +49,7 @@ Graduando em **Ciência da Computação na UNICAP** (Recife, PE), com foco em **
 
 ---
 
-### `$ cat stack.json`
+### `// Stack Tecnológica`
 
 **Dados & Machine Learning**  
 ![Python](https://img.shields.io/badge/Python-0A0F0D?style=flat-square&logo=python&logoColor=00FF41)
@@ -67,7 +67,7 @@ Graduando em **Ciência da Computação na UNICAP** (Recife, PE), com foco em **
 
 ---
 
-### `$ ./connect.sh`
+### `// Contato`
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-in%2Farthur--leite30-0A0F0D?style=flat-square&labelColor=003B00&color=00FF41&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-leite30)
 [![Email](https://img.shields.io/badge/EMAIL-CONTATO-0A0F0D?style=flat-square&labelColor=003B00&color=00FF41&logo=gmail&logoColor=white)](mailto:seu-email@gmail.com)
